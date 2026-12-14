@@ -1,0 +1,20 @@
+{
+  "name": "nomad",
+  "package": "python-nomad",
+  "version": "1.0.0",
+  "title": "مكتبة nomad للغة APL",
+  "description": "مكتبة nomad للغة APL. كلمات عربية للغة APL تلف حزمة nomad.",
+  "entry": "nomad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-nomad"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nomad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nomad"
+}
